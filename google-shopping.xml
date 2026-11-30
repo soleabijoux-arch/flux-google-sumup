@@ -6,31 +6,13 @@
     <description>Bijoux en acier inoxydable Solea Breizh Bijoux</description>
     <item>
       <g:id>bijou-1</g:id>
-      <g:title>Bague anti stress Ambre</g:title>
-      <g:description>Bague anti stress ajustable soleil rotatif. 
-Bijoux en acier inoxydable, résistent à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/bague-anti-stress-ambre</g:link>
-      <g:image_link>https://images.sumup.com/img_35XPRZHPJN8BFR9DFG7F5VGG4G</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-2</g:id>
       <g:title>Bague Bleuenn</g:title>
       <g:description>Bague fine ajustable à maillons entrelacés. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
 Taille maximale : 8/48
 Taille minimale : 3/43
 Couleur : Doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bague-bleuenn</g:link>
+      <g:link>https://solea-breizh-bijoux.fr/article/bague-bleuenn</g:link>
       <g:image_link>https://images.sumup.com/img_56R6JQQ2ET9WTA0HWHBS7MZ9SQ</g:image_link>
       <g:price>9.00 EUR</g:price>
       <g:condition>new</g:condition>
@@ -43,7 +25,7 @@ Couleur : Doré</g:description>
       <g:color>Bleu</g:color>
     </item>
     <item>
-      <g:id>bijou-3</g:id>
+      <g:id>bijou-2</g:id>
       <g:title>Bague Capucine</g:title>
       <g:description>Bague ajustable fleurs Sakura entrelacées. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -62,7 +44,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-4</g:id>
+      <g:id>bijou-3</g:id>
       <g:title>Bague Claire</g:title>
       <g:description>Bague épaisse ajustable effet martelé avec pendentif cercle lisse.
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et ne se rouille pas dans le temps. Ils sont garantis sans nickel, sans cadmium et sans sel de plomb.
@@ -82,7 +64,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-5</g:id>
+      <g:id>bijou-4</g:id>
       <g:title>Bague Coline</g:title>
       <g:description>Bague large ouverte dorée pendentif ovale pavé de strass. 
 Bijoux en acier inoxydable, résistant à l&amp;#039;eau et au temps, Ils sont garantis sans plomb, sans nickel et sans cadmium.
@@ -102,7 +84,7 @@ Taille pendentif : 1,4 cm * 0,8 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-6</g:id>
+      <g:id>bijou-5</g:id>
       <g:title>Bague Elise</g:title>
       <g:description>Bague ajustable à fleurs entrelacées. 
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
@@ -121,7 +103,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-7</g:id>
+      <g:id>bijou-6</g:id>
       <g:title>Bague Illy</g:title>
       <g:description>Bague réglable coeur ajouré martelé 19x16 mm 
 T. 53 à 56 
@@ -140,7 +122,7 @@ Couleur : doré ou argenté</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-8</g:id>
+      <g:id>bijou-7</g:id>
       <g:title>Bague Lilwenn</g:title>
       <g:description>Bague motif étoile centrale ajourée réglable
 En acier inoxydable, Sans Nickel, Plomb et cadmium
@@ -158,7 +140,7 @@ Largeur : 0,9 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-9</g:id>
+      <g:id>bijou-8</g:id>
       <g:title>Bague Mélie</g:title>
       <g:description>Bague fleur émaillée.
 Ajustable et confortable, elle est en acier inoxydable pour un éclat durable et une excellente résistance à l’eau au quotidien.</g:description>
@@ -175,7 +157,7 @@ Ajustable et confortable, elle est en acier inoxydable pour un éclat durable et
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-10</g:id>
+      <g:id>bijou-9</g:id>
       <g:title>Bague Sacha</g:title>
       <g:description>Bague ajustable en forme de vague.
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.</g:description>
@@ -192,713 +174,7 @@ Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au te
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-11</g:id>
-      <g:title>Bracelet Agathe</g:title>
-      <g:description>Bracelet double chaîne avec nœud
-En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
-Longueur : 17 cm
-Rallonge : 3,5 cm
-Couleur : argent</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/bracelet-agathe</g:link>
-      <g:image_link>https://images.sumup.com/img_3Z2W53R59885RS1Q6MBJADCXY2</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-12</g:id>
-      <g:title>Bracelet Albane</g:title>
-      <g:description>Bracelet à breloques thème fleurs blanches.
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-albane</g:link>
-      <g:image_link>https://images.sumup.com/img_0N0X9DQ24N8K9SJADNZGN142PF</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-13</g:id>
-      <g:title>Bracelet Anaëlle</g:title>
-      <g:description>Bracelet à breloques cœurs
-Bijoux en acier inoxydable, sans nickel, plomb et cadmium
-Longueur : 15,5 cm
-Rallonge : 5 cm
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-anaelle</g:link>
-      <g:image_link>https://images.sumup.com/img_3CETFZ6YME9NBRZRPJYV6ETHF0</g:image_link>
-      <g:price>12.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-14</g:id>
-      <g:title>Bracelet Anne</g:title>
-      <g:description>Bracelet de trois mailles ovales lisses. 
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Longueur : 17 cm
-Rallonge : 3,5 cm
-Taille ovale : 1 cm * 1,5 cm
-Couleur : Argenté</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-anne</g:link>
-      <g:image_link>https://images.sumup.com/img_10FG7G122N8X4BNN5R5GCTSB6Q</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-15</g:id>
-      <g:title>Bracelet Céleste</g:title>
-      <g:description>Bracelet mailles marines
-En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
-Longueur : 16 cm
-Rallonge : 6 cm
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-celeste</g:link>
-      <g:image_link>https://images.sumup.com/img_2J2113GB3E884R49B4146JJ4RH</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-16</g:id>
-      <g:title>Bracelet de bras Jeanne</g:title>
-      <g:description>Bracelet de bras ouvert motif double fleur
-Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
-Diamètre : 9,5 cm
-Taille de la feuille : 2,5 cm * 2,5 cm
-Couleur : Doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-de-bras-jeanne</g:link>
-      <g:image_link>https://images.sumup.com/img_1RT19A00G0978B3T1Q3BRKGB9F</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-17</g:id>
-      <g:title>Bracelet Flore</g:title>
-      <g:description>Bracelet composé d’une succession de trèfles pavés de zircons
-Bijou en acier inoxydable</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-flore</g:link>
-      <g:image_link>https://images.sumup.com/img_02AG339KJK82EBFF9CW9ARH4SH</g:image_link>
-      <g:price>20.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-18</g:id>
-      <g:title>Bracelet Florine</g:title>
-      <g:description>Bracelet composé de 5 petites fleurs en acier inoxydable.
-Acier inoxydable doré, résistant à l’eau
-Longueur ajustable
-Couleur doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-florine</g:link>
-      <g:image_link>https://images.sumup.com/img_77F1Y2YYFB85GRP8DNT976QBVV</g:image_link>
-      <g:price>12.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-19</g:id>
-      <g:title>Bracelet Inès</g:title>
-      <g:description>Bracelet double tour Maillons larges
-Bijoux en acier inoxydable, sans nickel, plomb et cadmium
-Longueur : 15 cm
-Rallonge : 5,5 cm
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-ines</g:link>
-      <g:image_link>https://images.sumup.com/img_3JZR65K4CX8MY8WSJ856X0JDQF</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-20</g:id>
-      <g:title>Bracelet Jade</g:title>
-      <g:description>Bracelet perles et coquillages pendentif palmier. 
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Longueur bracelet : 16,5 cm
-Rallonge : 3 cm
-Couleur : Doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-jade</g:link>
-      <g:image_link>https://images.sumup.com/img_3KGRGGEBGK92S9S8969223W8A0</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-21</g:id>
-      <g:title>Bracelet Juliette</g:title>
-      <g:description>Bracelet maille serpent plate. 
-Bijoux en acier inoxydable, garantis sans nickel, sans cadmium et sans sel de plomb.
-Longueur bracelet : 17 cm
-Longueur rallonge : 5 cm
-Largeur : 0.4 cm
-Couleur : Doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-juliette</g:link>
-      <g:image_link>https://images.sumup.com/img_6XHVXNA65G8F8TDGSAJWHTQ8QX</g:image_link>
-      <g:price>12.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-22</g:id>
-      <g:title>Bracelet Lilia</g:title>
-      <g:description>Bracelet à breloques thème fleurs blanches.
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-lilia</g:link>
-      <g:image_link>https://images.sumup.com/img_5PGBAQTX6N8DG9PFEKWDSAB0SB</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-23</g:id>
-      <g:title>Bracelet Maud</g:title>
-      <g:description>Bracelet strass ovale rond acier inoxydable doré élégant fin
-Bijoux en acier inoxydable, sans nickel, sans cadmium et sans sel de plomb
-Longueur : 15 cm
-Rallonge : 4 cm
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-maud</g:link>
-      <g:image_link>https://images.sumup.com/img_4BDZCWH9S9862TVM2P4DHMA1F0</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-24</g:id>
-      <g:title>Bracelet Mila</g:title>
-      <g:description>Bracelet charms étoile et ovale graphique
-En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
-Longueur : 15 cm
-Rallonge : 4 cm
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-mila</g:link>
-      <g:image_link>https://images.sumup.com/img_7PP6GTFW248DB8F6QH3SWN2Z99</g:image_link>
-      <g:price>12.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-25</g:id>
-      <g:title>Bracelet népalais Adèle</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : 6,5cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-adele</g:link>
-      <g:image_link>https://images.sumup.com/img_09PXC40N7K8N6TT9WMCK58F76S</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-26</g:id>
-      <g:title>Bracelet népalais Alba</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-alba</g:link>
-      <g:image_link>https://images.sumup.com/img_5YEXBN8EXB9QV8C9CGRCHVFVDB</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-27</g:id>
-      <g:title>Bracelet népalais Alix</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/bracelet-nepalais-alix</g:link>
-      <g:image_link>https://images.sumup.com/img_21NT4JH2Q29BDTW27S7PESTX72</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-28</g:id>
-      <g:title>Bracelet népalais Amandine</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-amandine</g:link>
-      <g:image_link>https://images.sumup.com/img_5XWJA0F5M79S2S6GR3A501SD99</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-29</g:id>
-      <g:title>Bracelet népalais Arwen</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : 6,5cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-arwen</g:link>
-      <g:image_link>https://images.sumup.com/img_1KSRZ1T3ZD96EAY7YJF3HDY6AG</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-30</g:id>
-      <g:title>Bracelet népalais Clémence</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : 6,5cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-clemence</g:link>
-      <g:image_link>https://images.sumup.com/img_3EAHV6FJER92BVMY9YKCSFJCQQ</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-31</g:id>
-      <g:title>Bracelet népalais Clémentine</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-clementine</g:link>
-      <g:image_link>https://images.sumup.com/img_031JPQJEVV9D5TXFYC3KDKT0Y2</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-32</g:id>
-      <g:title>Bracelet népalais Julie</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-julie</g:link>
-      <g:image_link>https://images.sumup.com/img_0TXVVAX29E8SA9YMEREZFPFQNW</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-33</g:id>
-      <g:title>Bracelet népalais Krystal</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-krystal</g:link>
-      <g:image_link>https://images.sumup.com/img_7QE14K29939H2AP2VPFSEYY9QC</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-34</g:id>
-      <g:title>Bracelet népalais Laurane</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-laurane</g:link>
-      <g:image_link>https://images.sumup.com/img_2XD3W9JG9N8JT9G4QCYXM3DV36</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-35</g:id>
-      <g:title>Bracelet népalais Lilou</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-lilou</g:link>
-      <g:image_link>https://images.sumup.com/img_4ZSNJ06DAT86MVM2DGMHGG8TGW</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-36</g:id>
-      <g:title>Bracelet népalais Loeiza</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-loeiza</g:link>
-      <g:image_link>https://images.sumup.com/img_1Z8A27VGK59GYRKW89RF28TANS</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-37</g:id>
-      <g:title>Bracelet népalais Lyse</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : 6,5cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-lyse</g:link>
-      <g:image_link>https://images.sumup.com/img_1R8G5KB4YR8NKRSMKXTF65NTRM</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-38</g:id>
-      <g:title>Bracelet népalais Maelys</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-maelys</g:link>
-      <g:image_link>https://images.sumup.com/img_40DP5096C69GABNJKRSVD0X54H</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-39</g:id>
-      <g:title>Bracelet népalais Paula</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-paula</g:link>
-      <g:image_link>https://images.sumup.com/img_05RGE8VTV78Q39N30BPQ1TNMJZ</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-40</g:id>
-      <g:title>Bracelet népalais Salomé</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-salome</g:link>
-      <g:image_link>https://images.sumup.com/img_57843K24FZ91ESE04SJRFVKN6E</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-41</g:id>
-      <g:title>Bracelet népalais Sophie</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : 6,5cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-sophie</g:link>
-      <g:image_link>https://images.sumup.com/img_2M5ZX3WGF78W89P4RVQ6KJJZT9</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-42</g:id>
-      <g:title>Bracelet népalais Wendy</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-wendy</g:link>
-      <g:image_link>https://images.sumup.com/img_4TCCRD4YT29PHB8VAZ0FEQSRES</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-43</g:id>
-      <g:title>Bracelet népalais Zélie</g:title>
-      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
-Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
-Diamètre intérieur : de 5,5 à 6,2 cm
-Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/bracelet-nepalais-zelie</g:link>
-      <g:image_link>https://images.sumup.com/img_3W2D7DT8SQ9JETSC0CKJC5M9AR</g:image_link>
-      <g:price>13.50 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-44</g:id>
-      <g:title>Bracelet Sidonie</g:title>
-      <g:description>Bracelet maille marine en acier inoxydable doré avec fil de jade diamètre 1mm</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-sidonie</g:link>
-      <g:image_link>https://images.sumup.com/img_3CC9GTG0DP8GGTNHXD38AGEE9F</g:image_link>
-      <g:price>7.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-45</g:id>
-      <g:title>Bracelet Ysis</g:title>
-      <g:description>Bracelet double rang orné d’une jolie fleur centrale et d’un strass scintillant.
-Bijoux en acier inoxydable</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-ysis</g:link>
-      <g:image_link>https://images.sumup.com/img_2SK3J6CBJ79QAT9CYEEK4MKAN8</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-46</g:id>
-      <g:title>Bracelet Yumi</g:title>
-      <g:description>Bracelet perles Miyuki coulissants cordon ajustable
-Légers, résistants et confortables, ils s’adaptent à tous les poignets
-Existe en plusieurs coloris : bleu, violet, rose, vert, orange, blanc, noir</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-yumi</g:link>
-      <g:image_link>https://images.sumup.com/img_50M7CYKZ8Y8FRV81TA9AKTMVFZ</g:image_link>
-      <g:price>7.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-47</g:id>
-      <g:title>Chaîne de main Lola</g:title>
-      <g:description>Chaîne de main minimaliste anneaux sertis de strass.
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Longueur : 16,5 cm
-Longueur rallonge : 2,5 cm
-Couleur : Doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/chaine-de-main-lola</g:link>
-      <g:image_link>https://images.sumup.com/img_16N5PFK5T390XV52RDE9DWQ8CF</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-48</g:id>
+      <g:id>bijou-10</g:id>
       <g:title>Collier Anouck</g:title>
       <g:description>Collier chaîne fine avec fleur 5 pétales. 
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps. Ils sont garantis sans nickel, sans cadmium et sans sel de plomb.
@@ -916,27 +192,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-49</g:id>
-      <g:title>Collier Clervie</g:title>
-      <g:description>Collier chaîne fine pendentifs ginkgo cascade. 
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Longueur collier : 40 cm
-Rallonge : 4 cm
-Couleur : Doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/collier-clervie</g:link>
-      <g:image_link>https://images.sumup.com/img_28QYCP37Z69828SWKZSEW1E4PH</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-50</g:id>
+      <g:id>bijou-11</g:id>
       <g:title>Collier Éline</g:title>
       <g:description>Collier à breloques soleil en acier inoxydable, décoré de pendentifs soleil, fleur et cœur pour un look tendance et lumineux
 Couleur : doré</g:description>
@@ -953,7 +209,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-51</g:id>
+      <g:id>bijou-12</g:id>
       <g:title>Collier Eva</g:title>
       <g:description>Collier Y à pendentif ovale mobile strassé.
 Bijoux fabriqués en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -974,7 +230,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-52</g:id>
+      <g:id>bijou-13</g:id>
       <g:title>Collier Faustine</g:title>
       <g:description>Collier ovales ajourés
 En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
@@ -993,7 +249,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-53</g:id>
+      <g:id>bijou-14</g:id>
       <g:title>Collier Kayla</g:title>
       <g:description>Collier pendentif arbre de vie orné de strass. 
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
@@ -1013,7 +269,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-54</g:id>
+      <g:id>bijou-15</g:id>
       <g:title>Collier Lou</g:title>
       <g:description>Collier à double chaîne et détails mailles marines. 
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
@@ -1032,7 +288,7 @@ Rallonge : 4 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-55</g:id>
+      <g:id>bijou-16</g:id>
       <g:title>Collier Louane</g:title>
       <g:description>Collier Motif maille marine
 En acier inoxydable, Sans Nickel , Plomb et Cadmium
@@ -1051,7 +307,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-56</g:id>
+      <g:id>bijou-17</g:id>
       <g:title>Collier Louna</g:title>
       <g:description>Collier Doré Trèfles Porte-Bonheur
 En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
@@ -1070,7 +326,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-57</g:id>
+      <g:id>bijou-18</g:id>
       <g:title>Collier Lyne</g:title>
       <g:description>Collier à petits ovales ajourés. Tous nos produits sont fabriqués en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
 Longueur : 41,5 cm
@@ -1089,7 +345,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-58</g:id>
+      <g:id>bijou-19</g:id>
       <g:title>Collier Manon</g:title>
       <g:description>Collier en acier inoxydable au design maille marine. Motif central serti de strass et finition en Y&amp;amp;nbsp;
 Couleur : doré</g:description>
@@ -1106,7 +362,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-59</g:id>
+      <g:id>bijou-20</g:id>
       <g:title>Collier Marie</g:title>
       <g:description>Collier Y avec étoiles. 
 Bijoux en acier inoxydable, garantis sans nickel, sans cadmium et sans sel de plomb.
@@ -1127,7 +383,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-60</g:id>
+      <g:id>bijou-21</g:id>
       <g:title>Collier Mathilde</g:title>
       <g:description>Collier en Y à motifs ovales ajourés.
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1148,7 +404,7 @@ couleur : Argenté</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-61</g:id>
+      <g:id>bijou-22</g:id>
       <g:title>Collier Océane</g:title>
       <g:description>Collier Pampilles petites Gouttes
 Bijoux en acier inoxydable, Sans Nickel, Plomb et Cadmium
@@ -1167,7 +423,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-62</g:id>
+      <g:id>bijou-23</g:id>
       <g:title>Collier Pauline</g:title>
       <g:description>Collier chaîne plate serpent doré en acier inoxydable 45 cm avec rallonge. Un bijou élégant, tendance et résistant pour sublimer toutes vos tenues.</g:description>
       <g:link>https://solea-breizh-bijoux.fr/product/collier-pauline</g:link>
@@ -1183,7 +439,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-63</g:id>
+      <g:id>bijou-24</g:id>
       <g:title>Collier Romane</g:title>
       <g:description>Collier breloque Arbre de Vie et strass
 En acier inoxydable, Sans Nickel, Plomb et Cadmium
@@ -1202,13 +458,13 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-64</g:id>
+      <g:id>bijou-25</g:id>
       <g:title>Collier Roxane</g:title>
       <g:description>Collier doré acier inoxydable cœur clé amour
 En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
 Longueur : 41 cm
 Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/collier-roxane</g:link>
+      <g:link>https://solea-breizh-bijoux.fr/product/collier-roxane</g:link>
       <g:image_link>https://images.sumup.com/img_728Z248P15923RAQMTGMTMD3A0</g:image_link>
       <g:price>15.00 EUR</g:price>
       <g:condition>new</g:condition>
@@ -1221,14 +477,14 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-65</g:id>
+      <g:id>bijou-26</g:id>
       <g:title>Collier Yasmine</g:title>
       <g:description>Collier orné de trois petites fleurs regroupées. 
 Bijoux en acier inoxydable, résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
 Longueur : 40,5 cm
 Rallonge : 5 cm
 Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/collier-yasmine</g:link>
+      <g:link>https://solea-breizh-bijoux.fr/article/collier-yasmine</g:link>
       <g:image_link>https://images.sumup.com/img_062381HBG78VSB4Y5WKJ11P9AR</g:image_link>
       <g:price>18.00 EUR</g:price>
       <g:condition>new</g:condition>
@@ -1241,7 +497,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-66</g:id>
+      <g:id>bijou-27</g:id>
       <g:title>Collier Zoé</g:title>
       <g:description>Collier cinq maillons ovales minimalistes. 
 Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps, ils sont garantis sans plomb, sans nickel et sans cadmium.
@@ -1260,292 +516,7 @@ Rallonge : 5 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-67</g:id>
-      <g:title>Jonc Charlotte</g:title>
-      <g:description>Bracelet ajustable orné de délicates fleurs émaillées.
-Bijoux en acier inoxydable doré, il est résistant à l’eau</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/jonc-charlotte</g:link>
-      <g:image_link>https://images.sumup.com/img_198HTJKT6S8WVB9JY3XRGDDC0B</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-68</g:id>
-      <g:title>Jonc Diane</g:title>
-      <g:description>Bracelet Jonc triple rang à breloques
-En acier inoxydable, Sans Nickel, Plomb et Cadmium
-Diamètre : 6cm au plus large
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-diane</g:link>
-      <g:image_link>https://images.sumup.com/img_18ARM02FRK8F6BB3C9QPXXYDNJ</g:image_link>
-      <g:price>15.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-69</g:id>
-      <g:title>Jonc Ema</g:title>
-      <g:description>Bracelet manchette fleur ajustable.
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-ema</g:link>
-      <g:image_link>https://images.sumup.com/img_4WN7QRPTSZ80YT8TNDFG3XJ2F1</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-70</g:id>
-      <g:title>Jonc Emy</g:title>
-      <g:description>Bracelet manchette ouvert orné de cinq fleurs sculptées.
-Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
-Epaisseur : 3,5 cm
-Diamètre : 5,5 cm
-Couleur : Argenté</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-emy</g:link>
-      <g:image_link>https://images.sumup.com/img_5SFWX3GX718PD8A66AKTV53PG1</g:image_link>
-      <g:price>18.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-71</g:id>
-      <g:title>Jonc Flora</g:title>
-      <g:description>Jonc sublimé d’un pendentif fleur délicatement gravé. Léger, élégant et intemporel, il se porte seul ou en accumulation pour un style raffiné au quotidien.
-Bijoux en en acier inoxydable
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-flora</g:link>
-      <g:image_link>https://images.sumup.com/img_4EV5CE51JC9R6SFPXCW5TKP1BZ</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-72</g:id>
-      <g:title>Jonc Maëlle</g:title>
-      <g:description>Bracelet Jonc Classique Brillant. 
-Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps.
-Diamètre interne : 6.5 cm
-Epaisseur : 2 mm
-Couleur : argenté</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-maelle</g:link>
-      <g:image_link>https://images.sumup.com/img_6EGGZSVV749XDVACD7SHYJTSZQ</g:image_link>
-      <g:price>10.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-73</g:id>
-      <g:title>Jonc Marine</g:title>
-      <g:description>Bracelet jonc tissu à pois en acier inoxydable</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-marine</g:link>
-      <g:image_link>https://images.sumup.com/img_7TCRTWE75A8DFTWQAH2J6HT730</g:image_link>
-      <g:price>17.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-74</g:id>
-      <g:title>Jonc Noémie</g:title>
-      <g:description>Bracelet jonc résine fin rond.
-Diamètre intérieur : 6,7 cm
-Largeur : 0,6 cm</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-noemie</g:link>
-      <g:image_link>https://images.sumup.com/img_6YDJJM9MR29B8RNVN6WFDC1YH5</g:image_link>
-      <g:price>6.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-75</g:id>
-      <g:title>Jonc Perrine</g:title>
-      <g:description>Bracelet Jonc Tissu en Acier Inoxydable</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-perrine</g:link>
-      <g:image_link>https://images.sumup.com/img_5VTE0KRECR816V9RP9VB6S9SBP</g:image_link>
-      <g:price>17.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-76</g:id>
-      <g:title>Jonc Rose</g:title>
-      <g:description>Bracelet jonc tissu vichy rose en acier inoxydable</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-rose</g:link>
-      <g:image_link>https://images.sumup.com/img_4574KD8KPP9AD96EXP6W4G9986</g:image_link>
-      <g:price>17.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Rose</g:color>
-    </item>
-    <item>
-      <g:id>bijou-77</g:id>
-      <g:title>Joncs Mathilde</g:title>
-      <g:description>Lot de 4 bracelets joncs en résine effet marbré, ambré et dorure . 
-Bijoux en acier inoxydable, qui résistent à l&amp;#039;eau et ne se rouille pas dans le temps. 
-Ils sont garantis sans nickel, sans cadmium et sans sel de plomb.
-Diamètre extérieur : 7,7 cm
-Largeur maximale : 0,7 cm</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/joncs-mathilde</g:link>
-      <g:image_link>https://images.sumup.com/img_2E11TV3KAZ9E2VJ0SH6704CZ87</g:image_link>
-      <g:price>20.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-78</g:id>
-      <g:title>Joncs Melissa</g:title>
-      <g:description>Lot de 3 bracelets dorés en acier inoxydable – ondulés &amp;amp;amp; lisse
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/joncs-melissa</g:link>
-      <g:image_link>https://images.sumup.com/img_1VJXMKQ1RH8AHVVBKTVQ6E63X6</g:image_link>
-      <g:price>12.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-79</g:id>
-      <g:title>Jonc thaïlandais Anong</g:title>
-      <g:description>Jonc thaïlandais motifs fleurs raffinés
-Acier inoxydable doré
-Émail coloré de haute qualité</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-thailandais-anong</g:link>
-      <g:image_link>https://images.sumup.com/img_7EMCDMJ1TA8F68VWA0TQ9JZDE3</g:image_link>
-      <g:price>20.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-80</g:id>
-      <g:title>Jonc thaïlandais Mai</g:title>
-      <g:description>Jonc thaïlandais en laiton, orné de délicats motifs fleurs émaillés aux couleurs lumineuses. 
-Pratique et confortable, ce jonc s&amp;#039;ouvre sur le côté, permettant un enfilage facile.
-Entretien : Pour préserver l&amp;#039;éclat des cristaux et de la dorure, éviter le contact avec l&amp;#039;eau, les partums ou les produits cosmétiques. Nettoyer délicatement avec un chiffon doux et sec.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-thailandais-mai</g:link>
-      <g:image_link>https://images.sumup.com/img_4TKB5VEN3K8V38K6P254DH5DEB</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-81</g:id>
-      <g:title>Jonc thaïlandais Nina</g:title>
-      <g:description>Jonc thaïlandais en laiton, orné de délicats motifs fleurs émaillés aux couleurs lumineuses.
-Pratique et confortable, ce jonc s&amp;#039;ouvre sur le côté, permettant un enfilage facile.
-Entretien : Pour préserver l&amp;#039;éclat des cristaux et de la dorure, éviter le contact avec l&amp;#039;eau, les partums ou les produits cosmétiques. Nettoyer délicatement avec un chiffon doux et sec.</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-thailandais-nina</g:link>
-      <g:image_link>https://images.sumup.com/img_2VMK18DS7V8C9AG9SPJA54CMTQ</g:image_link>
-      <g:price>14.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-82</g:id>
-      <g:title>Jonc Yaëlle</g:title>
-      <g:description>Bracelet jonc tissu léopard en acier inoxydable</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/jonc-yaelle</g:link>
-      <g:image_link>https://images.sumup.com/img_162ACMCGH88WVRDRR07MRBE1PE</g:image_link>
-      <g:price>17.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-83</g:id>
+      <g:id>bijou-28</g:id>
       <g:title>Sautoir Charlie</g:title>
       <g:description>Collier triple tour décoré de petits trèfles scintillants
 En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
@@ -1564,7 +535,7 @@ Longueur : 30 cm au plus long</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-84</g:id>
+      <g:id>bijou-29</g:id>
       <g:title>Sautoir Coralie</g:title>
       <g:description>Sautoir avec maillons boucle marine
 Bijoux en en acier inoxydable 
@@ -1582,7 +553,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-85</g:id>
+      <g:id>bijou-30</g:id>
       <g:title>Sautoir Enora</g:title>
       <g:description>Collier sautoir à maillons ovales et strassés. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1603,7 +574,7 @@ Couleur : Argenté</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-86</g:id>
+      <g:id>bijou-31</g:id>
       <g:title>Sautoir Léonie</g:title>
       <g:description>Sautoir composé de fines mailles marine pour un style chic et raffiné.
 En acier inoxydable résistant à l’eau, il conserve tout son éclat.
@@ -1622,7 +593,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-87</g:id>
+      <g:id>bijou-32</g:id>
       <g:title>Sautoir Lisa</g:title>
       <g:description>Sautoir cœur en acier inoxydable fait main
 Longueur 70 ou 80 cm au choix + extension 5 cm
@@ -1640,26 +611,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-88</g:id>
-      <g:title>Sautoir Lucie</g:title>
-      <g:description>Collier triple tours décoré avec des mailles marines scintillantes 
-En acier inoxydable, sans nickel, sans cadmium et sans sel de plomb
-Longueur : 60 cm
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/product/sautoir-lucie</g:link>
-      <g:image_link>https://images.sumup.com/img_0S3TMRDH5M9TXAHF0BFDFKXS2D</g:image_link>
-      <g:price>22.00 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-89</g:id>
+      <g:id>bijou-33</g:id>
       <g:title>Sautoir Maeva</g:title>
       <g:description>Sautoir à chaîne fine et maillons ovales style épuré. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1680,7 +632,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-90</g:id>
+      <g:id>bijou-34</g:id>
       <g:title>Sautoir Solenn</g:title>
       <g:description>Long sautoir boucle marine.
 Polyvalent, il se porte long pour un effet chic allongé ou en double tour pour un style plus tendance et structuré. Bijoux en acier inoxydable, résistant à l’eau et durable
@@ -1698,24 +650,7 @@ Couleun : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-91</g:id>
-      <g:title>Rallonge</g:title>
-      <g:description>Rallonge chaîne avec fermoir en acier Inoxydable
-Couleur : doré</g:description>
-      <g:link>https://solea-breizh-bijoux.fr/article/rallonge</g:link>
-      <g:image_link>https://images.sumup.com/img_4WQX9ZJZP98YQRBN7Z43NGR4DR</g:image_link>
-      <g:price>1.80 EUR</g:price>
-      <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
-      <g:brand>Solea Breizh Bijoux</g:brand>
-      <g:identifier_exists>no</g:identifier_exists>
-      <g:shipping_weight>0.1 kg</g:shipping_weight>
-      <g:age_group>adult</g:age_group>
-      <g:gender>female</g:gender>
-      <g:color>Doré</g:color>
-    </item>
-    <item>
-      <g:id>bijou-92</g:id>
+      <g:id>bijou-35</g:id>
       <g:title>Bijoux mystères</g:title>
       <g:description>Optez pour un assortiment de bijoux mystères 
 Bijoux en acier inoxydable résistant à l’eau et au temps
@@ -1737,7 +672,7 @@ Pour se faire plaisir ou faire plaisir
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-93</g:id>
+      <g:id>bijou-36</g:id>
       <g:title>Boucles d’oreilles Alyssia</g:title>
       <g:description>Boucles d&amp;#039;oreilles créoles étoile de mer plate . 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1756,7 +691,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-94</g:id>
+      <g:id>bijou-37</g:id>
       <g:title>Boucles d’oreilles Chloé</g:title>
       <g:description>Boucles d&amp;#039;Oreilles Mini Créoles avec feuilles et strass.
 Bijoux en acier inoxydable.
@@ -1774,7 +709,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-95</g:id>
+      <g:id>bijou-38</g:id>
       <g:title>Boucles d’oreilles Eve</g:title>
       <g:description>Boucles d’oreilles Eve - Création artisanale en acier inoxydable par Solea Breizh Bijoux.</g:description>
       <g:link>https://solea-breizh-bijoux.fr/product/boucles-doreilles-eve</g:link>
@@ -1789,7 +724,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-96</g:id>
+      <g:id>bijou-39</g:id>
       <g:title>Boucles d’oreilles Fleur</g:title>
       <g:description>Boucles d&amp;#039;oreilles clous fleur ligne ajourée. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1808,7 +743,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-97</g:id>
+      <g:id>bijou-40</g:id>
       <g:title>Boucles d’oreilles Jenna</g:title>
       <g:description>Boucles d’oreilles fleur en acier inoxydable
 Couleur : doré</g:description>
@@ -1825,7 +760,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-98</g:id>
+      <g:id>bijou-41</g:id>
       <g:title>Boucles d’oreilles Laure</g:title>
       <g:description>Boucles Acier inoxydable Fleurs Résine colorés
 Bijoux en Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
@@ -1844,7 +779,7 @@ Fleur : diamètre 2cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-99</g:id>
+      <g:id>bijou-42</g:id>
       <g:title>Boucles d’oreilles Léa</g:title>
       <g:description>Boucles d&amp;#039;oreilles créole avec mini coquillage et perle. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1863,7 +798,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-100</g:id>
+      <g:id>bijou-43</g:id>
       <g:title>Boucles d’oreilles Leann</g:title>
       <g:description>Boucles d’oreilles clous fleur filaire ajourée . 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1882,7 +817,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-101</g:id>
+      <g:id>bijou-44</g:id>
       <g:title>Boucles d’oreilles Liliana</g:title>
       <g:description>Créoles en acier inoxydable 
 Couleur : doré 
@@ -1900,7 +835,7 @@ Diamètre : 2cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-102</g:id>
+      <g:id>bijou-45</g:id>
       <g:title>Boucles d’oreilles Loreleï</g:title>
       <g:description>Créoles en acier inoxydable 
 Couleur : doré 
@@ -1918,7 +853,7 @@ Diamètre : 2 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-103</g:id>
+      <g:id>bijou-46</g:id>
       <g:title>Boucles d’oreilles Marina</g:title>
       <g:description>Boucles d’oreilles forme rectangle avec maille
 marine 
@@ -1937,7 +872,7 @@ Dimension : 3 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-104</g:id>
+      <g:id>bijou-47</g:id>
       <g:title>Boucles d’oreilles Maya</g:title>
       <g:description>Créoles en acier inoxydable 
 Couleur : doré
@@ -1955,7 +890,7 @@ Diamètre : 1,5 cm</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-105</g:id>
+      <g:id>bijou-48</g:id>
       <g:title>Boucles d’oreilles Norah</g:title>
       <g:description>Boucles d’oreilles clous à demi pétales bombés. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -1975,7 +910,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-106</g:id>
+      <g:id>bijou-49</g:id>
       <g:title>Boucles d’oreilles Orlane</g:title>
       <g:description>Boucles d’oreilles forme coeur
 Couleur : doré</g:description>
@@ -1992,7 +927,7 @@ Couleur : doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-107</g:id>
+      <g:id>bijou-50</g:id>
       <g:title>Boucles d’oreilles Sarah</g:title>
       <g:description>Boucles d’oreilles fleur avec strass. 
 Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
@@ -2010,7 +945,7 @@ Couleur : Doré</g:description>
       <g:color>Doré</g:color>
     </item>
     <item>
-      <g:id>bijou-108</g:id>
+      <g:id>bijou-51</g:id>
       <g:title>Boucles d’oreilles Théa</g:title>
       <g:description>Créoles en acier inoxydable 
 Couleur : doré 
@@ -2018,6 +953,881 @@ Diamètre : 1,4 cm</g:description>
       <g:link>https://solea-breizh-bijoux.fr/product/boucles-doreilles-thea</g:link>
       <g:image_link>https://images.sumup.com/img_023Z302SAW8PMAP2C9Q56V43DD</g:image_link>
       <g:price>6.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-52</g:id>
+      <g:title>Bracelet Agathe</g:title>
+      <g:description>Bracelet double chaîne avec nœud
+En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
+Longueur : 17 cm
+Rallonge : 3,5 cm
+Couleur : argent</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-agathe</g:link>
+      <g:image_link>https://images.sumup.com/img_3Z2W53R59885RS1Q6MBJADCXY2</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-53</g:id>
+      <g:title>Bracelet Albane</g:title>
+      <g:description>Bracelet à breloques thème fleurs blanches.
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-albane</g:link>
+      <g:image_link>https://images.sumup.com/img_0N0X9DQ24N8K9SJADNZGN142PF</g:image_link>
+      <g:price>18.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-54</g:id>
+      <g:title>Bracelet Anaëlle</g:title>
+      <g:description>Bracelet à breloques cœurs
+Bijoux en acier inoxydable, sans nickel, plomb et cadmium
+Longueur : 15,5 cm
+Rallonge : 5 cm
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-anaelle</g:link>
+      <g:image_link>https://images.sumup.com/img_3CETFZ6YME9NBRZRPJYV6ETHF0</g:image_link>
+      <g:price>12.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-55</g:id>
+      <g:title>Bracelet Anne</g:title>
+      <g:description>Bracelet de trois mailles ovales lisses. 
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Longueur : 17 cm
+Rallonge : 3,5 cm
+Taille ovale : 1 cm * 1,5 cm
+Couleur : Argenté</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-anne</g:link>
+      <g:image_link>https://images.sumup.com/img_10FG7G122N8X4BNN5R5GCTSB6Q</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-56</g:id>
+      <g:title>Bracelet Flore</g:title>
+      <g:description>Bracelet composé d’une succession de trèfles pavés de zircons
+Bijou en acier inoxydable</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-flore</g:link>
+      <g:image_link>https://images.sumup.com/img_02AG339KJK82EBFF9CW9ARH4SH</g:image_link>
+      <g:price>20.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-57</g:id>
+      <g:title>Bracelet Florine</g:title>
+      <g:description>Bracelet composé de 5 petites fleurs en acier inoxydable.
+Acier inoxydable doré, résistant à l’eau
+Longueur ajustable
+Couleur doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-florine</g:link>
+      <g:image_link>https://images.sumup.com/img_77F1Y2YYFB85GRP8DNT976QBVV</g:image_link>
+      <g:price>12.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-58</g:id>
+      <g:title>Bracelet Inès</g:title>
+      <g:description>Bracelet double tour Maillons larges
+Bijoux en acier inoxydable, sans nickel, plomb et cadmium
+Longueur : 15 cm
+Rallonge : 5,5 cm
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-ines</g:link>
+      <g:image_link>https://images.sumup.com/img_3JZR65K4CX8MY8WSJ856X0JDQF</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-59</g:id>
+      <g:title>Bracelet Jade</g:title>
+      <g:description>Bracelet perles et coquillages pendentif palmier. 
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Longueur bracelet : 16,5 cm
+Rallonge : 3 cm
+Couleur : Doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-jade</g:link>
+      <g:image_link>https://images.sumup.com/img_3KGRGGEBGK92S9S8969223W8A0</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-60</g:id>
+      <g:title>Bracelet Juliette</g:title>
+      <g:description>Bracelet maille serpent plate. 
+Bijoux en acier inoxydable, garantis sans nickel, sans cadmium et sans sel de plomb.
+Longueur bracelet : 17 cm
+Longueur rallonge : 5 cm
+Largeur : 0.4 cm
+Couleur : Doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-juliette</g:link>
+      <g:image_link>https://images.sumup.com/img_6XHVXNA65G8F8TDGSAJWHTQ8QX</g:image_link>
+      <g:price>12.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-61</g:id>
+      <g:title>Bracelet Lilia</g:title>
+      <g:description>Bracelet à breloques thème fleurs blanches.
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-lilia</g:link>
+      <g:image_link>https://images.sumup.com/img_5PGBAQTX6N8DG9PFEKWDSAB0SB</g:image_link>
+      <g:price>18.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-62</g:id>
+      <g:title>Bracelet Maud</g:title>
+      <g:description>Bracelet strass ovale rond acier inoxydable doré élégant fin
+Bijoux en acier inoxydable, sans nickel, sans cadmium et sans sel de plomb
+Longueur : 15 cm
+Rallonge : 4 cm
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-maud</g:link>
+      <g:image_link>https://images.sumup.com/img_4BDZCWH9S9862TVM2P4DHMA1F0</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-63</g:id>
+      <g:title>Bracelet Mila</g:title>
+      <g:description>Bracelet charms étoile et ovale graphique
+En Acier Inoxydable, Sans Nickel, sans Cadmium et sans Sel de Plomb
+Longueur : 15 cm
+Rallonge : 4 cm
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-mila</g:link>
+      <g:image_link>https://images.sumup.com/img_7PP6GTFW248DB8F6QH3SWN2Z99</g:image_link>
+      <g:price>12.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-64</g:id>
+      <g:title>Bracelet népalais Adèle</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : 6,5cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-adele</g:link>
+      <g:image_link>https://images.sumup.com/img_09PXC40N7K8N6TT9WMCK58F76S</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-65</g:id>
+      <g:title>Bracelet népalais Alba</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-alba</g:link>
+      <g:image_link>https://images.sumup.com/img_5YEXBN8EXB9QV8C9CGRCHVFVDB</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-66</g:id>
+      <g:title>Bracelet népalais Alix</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-alix</g:link>
+      <g:image_link>https://images.sumup.com/img_21NT4JH2Q29BDTW27S7PESTX72</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-67</g:id>
+      <g:title>Bracelet népalais Amandine</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-amandine</g:link>
+      <g:image_link>https://images.sumup.com/img_5XWJA0F5M79S2S6GR3A501SD99</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-68</g:id>
+      <g:title>Bracelet népalais Arwen</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : 6,5cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-arwen</g:link>
+      <g:image_link>https://images.sumup.com/img_1KSRZ1T3ZD96EAY7YJF3HDY6AG</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-69</g:id>
+      <g:title>Bracelet népalais Clémentine</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-clementine</g:link>
+      <g:image_link>https://images.sumup.com/img_031JPQJEVV9D5TXFYC3KDKT0Y2</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-70</g:id>
+      <g:title>Bracelet népalais Krystal</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-krystal</g:link>
+      <g:image_link>https://images.sumup.com/img_7QE14K29939H2AP2VPFSEYY9QC</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-71</g:id>
+      <g:title>Bracelet népalais Laurane</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-laurane</g:link>
+      <g:image_link>https://images.sumup.com/img_2XD3W9JG9N8JT9G4QCYXM3DV36</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-72</g:id>
+      <g:title>Bracelet népalais Lilou</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-lilou</g:link>
+      <g:image_link>https://images.sumup.com/img_4ZSNJ06DAT86MVM2DGMHGG8TGW</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-73</g:id>
+      <g:title>Bracelet népalais Lyse</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : 6,5cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-lyse</g:link>
+      <g:image_link>https://images.sumup.com/img_1R8G5KB4YR8NKRSMKXTF65NTRM</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-74</g:id>
+      <g:title>Bracelet népalais Maelys</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-maelys</g:link>
+      <g:image_link>https://images.sumup.com/img_40DP5096C69GABNJKRSVD0X54H</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-75</g:id>
+      <g:title>Bracelet népalais Paula</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-paula</g:link>
+      <g:image_link>https://images.sumup.com/img_05RGE8VTV78Q39N30BPQ1TNMJZ</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-76</g:id>
+      <g:title>Bracelet népalais Salomé</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-salome</g:link>
+      <g:image_link>https://images.sumup.com/img_57843K24FZ91ESE04SJRFVKN6E</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-77</g:id>
+      <g:title>Bracelet népalais Sophie</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : 6,5cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-sophie</g:link>
+      <g:image_link>https://images.sumup.com/img_2M5ZX3WGF78W89P4RVQ6KJJZT9</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-78</g:id>
+      <g:title>Bracelet népalais Wendy</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-wendy</g:link>
+      <g:image_link>https://images.sumup.com/img_4TCCRD4YT29PHB8VAZ0FEQSRES</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-79</g:id>
+      <g:title>Bracelet népalais Zélie</g:title>
+      <g:description>Bracelet népalais, fait main au pied de l&amp;#039;Everest.
+Fabriqué à partir de perles de verre et crocheté à la main sur un fil de coton de haute qualité.
+Diamètre intérieur : de 5,5 à 6,2 cm
+Il s&amp;#039;enfile facilement en le roulant autour de votre main et peut être légèrement étiré pour un ajustement parfait. Léger et agréable à porter, il se combine harmonieusement avec d’autres bracelets.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-nepalais-zelie</g:link>
+      <g:image_link>https://images.sumup.com/img_3W2D7DT8SQ9JETSC0CKJC5M9AR</g:image_link>
+      <g:price>13.50 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-80</g:id>
+      <g:title>Bracelet Sidonie</g:title>
+      <g:description>Bracelet maille marine en acier inoxydable doré avec fil de jade diamètre 1mm</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-sidonie</g:link>
+      <g:image_link>https://images.sumup.com/img_3CC9GTG0DP8GGTNHXD38AGEE9F</g:image_link>
+      <g:price>7.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-81</g:id>
+      <g:title>Bracelet Ysis</g:title>
+      <g:description>Bracelet double rang orné d’une jolie fleur centrale et d’un strass scintillant.
+Bijoux en acier inoxydable</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-ysis</g:link>
+      <g:image_link>https://images.sumup.com/img_2SK3J6CBJ79QAT9CYEEK4MKAN8</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-82</g:id>
+      <g:title>Bracelet Yumi</g:title>
+      <g:description>Bracelet perles Miyuki coulissants cordon ajustable
+Légers, résistants et confortables, ils s’adaptent à tous les poignets
+Existe en plusieurs coloris : bleu, violet, rose, vert, orange, blanc, noir</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/bracelet-yumi</g:link>
+      <g:image_link>https://images.sumup.com/img_50M7CYKZ8Y8FRV81TA9AKTMVFZ</g:image_link>
+      <g:price>7.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-83</g:id>
+      <g:title>Chaîne de main Lola</g:title>
+      <g:description>Chaîne de main minimaliste anneaux sertis de strass.
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Longueur : 16,5 cm
+Longueur rallonge : 2,5 cm
+Couleur : Doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/chaine-de-main-lola</g:link>
+      <g:image_link>https://images.sumup.com/img_16N5PFK5T390XV52RDE9DWQ8CF</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-84</g:id>
+      <g:title>Jonc Charlotte</g:title>
+      <g:description>Bracelet ajustable orné de délicates fleurs émaillées.
+Bijoux en acier inoxydable doré, il est résistant à l’eau</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-charlotte</g:link>
+      <g:image_link>https://images.sumup.com/img_198HTJKT6S8WVB9JY3XRGDDC0B</g:image_link>
+      <g:price>18.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-85</g:id>
+      <g:title>Jonc Diane</g:title>
+      <g:description>Bracelet Jonc triple rang à breloques
+En acier inoxydable, Sans Nickel, Plomb et Cadmium
+Diamètre : 6cm au plus large
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-diane</g:link>
+      <g:image_link>https://images.sumup.com/img_18ARM02FRK8F6BB3C9QPXXYDNJ</g:image_link>
+      <g:price>15.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-86</g:id>
+      <g:title>Jonc Ema</g:title>
+      <g:description>Bracelet manchette fleur ajustable.
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-ema</g:link>
+      <g:image_link>https://images.sumup.com/img_4WN7QRPTSZ80YT8TNDFG3XJ2F1</g:image_link>
+      <g:price>18.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-87</g:id>
+      <g:title>Jonc Emy</g:title>
+      <g:description>Bracelet manchette ouvert orné de cinq fleurs sculptées.
+Bijoux en acier inoxydable, garantis sans plomb, sans nickel et sans cadmium.
+Epaisseur : 3,5 cm
+Diamètre : 5,5 cm
+Couleur : Argenté</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-emy</g:link>
+      <g:image_link>https://images.sumup.com/img_5SFWX3GX718PD8A66AKTV53PG1</g:image_link>
+      <g:price>18.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-88</g:id>
+      <g:title>Jonc Maëlle</g:title>
+      <g:description>Bracelet Jonc Classique Brillant. 
+Bijoux en acier inoxydable, un matériel qui résiste à l&amp;#039;eau et au temps.
+Diamètre interne : 6.5 cm
+Epaisseur : 2 mm
+Couleur : argenté</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-maelle</g:link>
+      <g:image_link>https://images.sumup.com/img_6EGGZSVV749XDVACD7SHYJTSZQ</g:image_link>
+      <g:price>10.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-89</g:id>
+      <g:title>Jonc Marine</g:title>
+      <g:description>Bracelet jonc tissu à pois en acier inoxydable</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-marine</g:link>
+      <g:image_link>https://images.sumup.com/img_7TCRTWE75A8DFTWQAH2J6HT730</g:image_link>
+      <g:price>17.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-90</g:id>
+      <g:title>Jonc Noémie</g:title>
+      <g:description>Bracelet jonc résine fin rond.
+Diamètre intérieur : 6,7 cm
+Largeur : 0,6 cm</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-noemie</g:link>
+      <g:image_link>https://images.sumup.com/img_6YDJJM9MR29B8RNVN6WFDC1YH5</g:image_link>
+      <g:price>6.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-91</g:id>
+      <g:title>Jonc Perrine</g:title>
+      <g:description>Bracelet Jonc Tissu en Acier Inoxydable</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-perrine</g:link>
+      <g:image_link>https://images.sumup.com/img_5VTE0KRECR816V9RP9VB6S9SBP</g:image_link>
+      <g:price>17.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-92</g:id>
+      <g:title>Jonc Rose</g:title>
+      <g:description>Bracelet jonc tissu vichy rose en acier inoxydable</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-rose</g:link>
+      <g:image_link>https://images.sumup.com/img_4574KD8KPP9AD96EXP6W4G9986</g:image_link>
+      <g:price>17.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Rose</g:color>
+    </item>
+    <item>
+      <g:id>bijou-93</g:id>
+      <g:title>Joncs Mathilde</g:title>
+      <g:description>Lot de 4 bracelets joncs en résine effet marbré, ambré et dorure . 
+Bijoux en acier inoxydable, qui résistent à l&amp;#039;eau et ne se rouille pas dans le temps. 
+Ils sont garantis sans nickel, sans cadmium et sans sel de plomb.
+Diamètre extérieur : 7,7 cm
+Largeur maximale : 0,7 cm</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/joncs-mathilde</g:link>
+      <g:image_link>https://images.sumup.com/img_2E11TV3KAZ9E2VJ0SH6704CZ87</g:image_link>
+      <g:price>20.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-94</g:id>
+      <g:title>Joncs Melissa</g:title>
+      <g:description>Lot de 3 bracelets dorés en acier inoxydable – ondulés &amp;amp;amp; lisse
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/joncs-melissa</g:link>
+      <g:image_link>https://images.sumup.com/img_1VJXMKQ1RH8AHVVBKTVQ6E63X6</g:image_link>
+      <g:price>12.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-95</g:id>
+      <g:title>Jonc thaïlandais Anong</g:title>
+      <g:description>Jonc thaïlandais motifs fleurs raffinés
+Acier inoxydable doré
+Émail coloré de haute qualité</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-thailandais-anong</g:link>
+      <g:image_link>https://images.sumup.com/img_7EMCDMJ1TA8F68VWA0TQ9JZDE3</g:image_link>
+      <g:price>20.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-96</g:id>
+      <g:title>Jonc thaïlandais Mai</g:title>
+      <g:description>Jonc thaïlandais en laiton, orné de délicats motifs fleurs émaillés aux couleurs lumineuses. 
+Pratique et confortable, ce jonc s&amp;#039;ouvre sur le côté, permettant un enfilage facile.
+Entretien : Pour préserver l&amp;#039;éclat des cristaux et de la dorure, éviter le contact avec l&amp;#039;eau, les partums ou les produits cosmétiques. Nettoyer délicatement avec un chiffon doux et sec.</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-thailandais-mai</g:link>
+      <g:image_link>https://images.sumup.com/img_4TKB5VEN3K8V38K6P254DH5DEB</g:image_link>
+      <g:price>14.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-97</g:id>
+      <g:title>Jonc Yaëlle</g:title>
+      <g:description>Bracelet jonc tissu léopard en acier inoxydable</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/jonc-yaelle</g:link>
+      <g:image_link>https://images.sumup.com/img_162ACMCGH88WVRDRR07MRBE1PE</g:image_link>
+      <g:price>17.00 EUR</g:price>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:brand>Solea Breizh Bijoux</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.1 kg</g:shipping_weight>
+      <g:age_group>adult</g:age_group>
+      <g:gender>female</g:gender>
+      <g:color>Doré</g:color>
+    </item>
+    <item>
+      <g:id>bijou-98</g:id>
+      <g:title>Rallonge</g:title>
+      <g:description>Rallonge chaîne avec fermoir en acier Inoxydable
+Couleur : doré</g:description>
+      <g:link>https://solea-breizh-bijoux.fr/product/rallonge</g:link>
+      <g:image_link>https://images.sumup.com/img_4WQX9ZJZP98YQRBN7Z43NGR4DR</g:image_link>
+      <g:price>1.80 EUR</g:price>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
       <g:brand>Solea Breizh Bijoux</g:brand>
